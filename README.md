@@ -821,6 +821,7 @@
 - [2025] RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies [[paper](https://arxiv.org/pdf/2506.18123)] [[project](https://robo-arena.github.io/)]
 - [2025] RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation [[paper](https://arxiv.org/pdf/2506.06677)] [[project](https://robocerebra.github.io/)]
 - [2025] DivScene: Benchmarking LVLMs for Object Navigation with Diverse Scenes and Objects [[paper](https://arxiv.org/abs/2410.02730)] [[project](https://zhaowei-wang-nlp.github.io/divscene-project-page/)]
+- [2025] PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI [[paper](https://arxiv.org/abs/2505.12707)]
 - [2025] EWMBENCH: Evaluating Scene, Motion, and Semantic Quality in Embodied World Models [[paper](https://arxiv.org/pdf/2505.09694)] [[project](https://github.com/AgibotTech/EWMBench)]
 - [2025] ManipBench: Benchmarking Vision-Language Models for Low-Level Robot Manipulation [[paper](https://arxiv.org/pdf/2505.09698)] [[project](https://manipbench.github.io/)]
 - [2025] [**CVPR 25**] RoboTwin: Dual-Arm Robot Benchmark with Generative Digital Twins [[paper](https://arxiv.org/pdf/2409.02920)] [[project](https://github.com/TianxingChen/RoboTwin)]
